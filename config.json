@@ -1,0 +1,38 @@
+{
+  "database": {
+    "path": "data/events.db",
+    "backup_interval_hours": 6
+  },
+  "scraper": {
+    "headless": true,
+    "rediscover_ms": 600000,
+    "poll_ms": 20000,
+    "nav_timeout_ms": 30000
+  },
+  "ml": {
+    "retrain_time": "03:00",
+    "min_ticks_for_retrain": 1000,
+    "ht_threshold": 0.75,
+    "ft_threshold": 0.70,
+    "press_window_minutes": 6
+  },
+  "betting": {
+    "initial_bankroll": 100.0,
+    "stake_percentage": 0.10,
+    "ht_reward": 0.2,
+    "ft_early_reward": 0.1,
+    "ft_late_reward": 0.2,
+    "loss_penalty": -1.0,
+    "ht_cutoff_minute": 35,
+    "ft_cutoff_minute": 80
+  },
+  "web": {
+    "port": 8000,
+    "host": "localhost",
+    "auto_refresh_seconds": 5
+  },
+  "notifications": {
+    "enable_sound": true,
+    "enable_popup": true
+  }
+}

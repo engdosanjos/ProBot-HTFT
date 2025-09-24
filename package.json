@@ -1,0 +1,19 @@
+{
+  "name": "goal-prediction-scraper",
+  "version": "1.0.0",
+  "description": "Live football scraper for goal prediction",
+  "main": "src/scraper/livescore_scraper.js",
+  "scripts": {
+    "start": "node src/scraper/livescore_scraper.js",
+    "dev": "nodemon src/scraper/livescore_scraper.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "sqlite3": "^5.1.6",
+    "better-sqlite3": "^8.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
